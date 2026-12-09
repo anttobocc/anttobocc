@@ -6,7 +6,7 @@
 
 📍 Corrientes, Argentina
 
-[🌐 Portfolio](https://anttobocc.pythonanywhere.com/) · [💼 LinkedIn](https://www.linkedin.com/in/boccalandro-antonella/) · [📧 Email](mailto:anttobocca@gmail.com)
+[🌐 Portfolio](https://anttobocc.pythonanywhere.com/) · [💼 LinkedIn](https://www.linkedin.com/in/boccalandro-antonella/) · [📧 Email](mailto:anttbocc@gmail.com)
 
 
 ---
@@ -98,7 +98,7 @@ Seguir creciendo como desarrolladora, participar en proyectos reales y continuar
 
 ## 🌐 Conectemos
 
-📧 **Email:** [anttobocca@gmail.com](mailto:anttobocca@gmail.com)
+📧 **Email:** [anttbocc@gmail.com](mailto:anttbocc@gmail.com)
 
 💼 **LinkedIn:** [Antonella Boccalandro](https://www.linkedin.com/in/boccalandro-antonella/)
 
