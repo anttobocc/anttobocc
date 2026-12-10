@@ -64,7 +64,7 @@ Actualmente estoy enfocada en seguir fortaleciendo mis conocimientos y comenzar 
 | Proyecto | Descripción | Stack |
 |----------|-------------|-------|
 | 🧁&nbsp;**[Caprichos](https://github.com/anttobocc/Caprichos.Store.Ctes)** | E-commerce gastronómico para un emprendimiento de pastelería. | Django · Python · SQLite |
-| 🎓&nbsp;**[EduControl](https://github.com/anttobocc/ProyectoGestorCursos)** | Sistema de gestión académica para cursos, estudiantes, profesores y entregables. | Django · React · TypeScript · PostgreSQL |
+| 🎓&nbsp;**[EduControl](https://github.com/anttobocc/ProyectoGestorCursos)** | Sistema de gestión académica desarrollado en equipo: cursos, alumnos, docentes, asistencia, calificaciones, entregas y reseñas, con roles de administrador, profesor y estudiante. | Python · Django · SQLite · HTML · CSS · Bootstrap |
 | 💻&nbsp;**[PlayCode](https://github.com/mimbicaceres/playcode-app)** | Aplicación web tipo playground para practicar programación. | React · TypeScript · Vite |
 | 🥗&nbsp;**[Nutrivid](https://github.com/anttobocc/Nutrivid)** | Tienda online desarrollada para una dietética con múltiples sucursales. | Django · Python · JavaScript |
 | 💅&nbsp;**[CherryNails](https://github.com/anttobocc/MerceNails---Gestor-de-turnos-)** | Sistema web de gestión de turnos para un emprendimiento de uñas. | Django · Python · JavaScript |
